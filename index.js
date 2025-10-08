@@ -15,7 +15,7 @@ http.createServer(function(req,res) {
         <h1>Hello, I'm Emma Bass<h1>
         <h2>About Me<h2>
         <p>I am a direct entry student going into my final year of
-            my BSc in Computer Science. I am from Michigan in the U.S.A. but 
+            my Bachelors in Computer Science. I am from Michigan in the U.S.A. but 
             I also lived in New York City for 4.5 years.<p>
     </body>
     </html>`);
